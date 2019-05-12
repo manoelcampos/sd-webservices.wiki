@@ -1,5 +1,12 @@
 = Links para Serviços SOAP
 
+Como SOAP é um protocolo em desuso, encontrar serviços online que ainda funcionam é raro.
+Aqui é apresentada uma lista de alguns serviços de exemplo, que podem ser utilizados
+para ver o funcionamento do protocolo.
+
+Para aplicações atuais, REST é o padrão mais utilizado. Diversos serviços
+REST, como conversão de moeda, podem facilmente ser encontrados online.
+
 == Conversão de Moeda
 
 O serviço SOAP abaixo é um dos raros que ainda funcionam.
