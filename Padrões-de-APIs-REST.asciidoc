@@ -1,2 +1,4 @@
 - https://cloud.google.com/blog/products/application-development/api-design-why-you-should-use-links-not-keys-to-represent-relationships-in-apis[API design: Why you should use links, not keys, to represent relationships in APIs]
 - https://engage.redhat.com/3scale-api-owners-s-201706160312?sc_cid=701f20000012mBbAAI[THE API OWNER'S MANUAL]
+- https://apihandyman.io
+- http://apistylebook.com/
