@@ -17,6 +17,6 @@ de permitir testar o serviço por meio de uma interface Web.
 - Website: http://currencyconverter.kowabunga.net/converter.asmx
 - WSDL: http://currencyconverter.kowabunga.net/converter.asmx?WSDL
 
-= REST
+= RESTful Web Services
 
 https://github.com/manoelcampos/sd-web-services/wiki/Padrões-de-APIs-REST[Padrões de APIs REST]
