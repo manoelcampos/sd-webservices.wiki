@@ -19,4 +19,4 @@ de permitir testar o serviço por meio de uma interface Web.
 
 = RESTful Web Services
 
-https://github.com/manoelcampos/sd-web-services/wiki/Padrões-de-APIs-REST[Padrões de APIs REST]
+- https://github.com/manoelcampos/sd-web-services/wiki/Padrões-de-APIs-REST[Padrões de APIs REST]
