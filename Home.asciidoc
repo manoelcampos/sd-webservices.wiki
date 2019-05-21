@@ -19,7 +19,7 @@ de permitir testar o serviço por meio de uma interface Web.
 
 === Documentação do Serviço
 
-A http://webservices.gama-system.com/descriptions-ER-eng.asp[documentação] está disponível apenas em Eslovênio. Use o Google Chrome para permitir tradução automática).
+A http://webservices.gama-system.com/descriptions-ER-eng.asp[documentação] está disponível apenas em Eslovênio. Use o Google Chrome para permitir tradução automática.
 
 = RESTful Web Services
 
