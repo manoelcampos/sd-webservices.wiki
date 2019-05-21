@@ -16,7 +16,9 @@ de permitir testar o serviço por meio de uma interface Web.
 
 - Website: http://webservices.gama-system.com/exchangerates.asmx
 - WSDL: http://webservices.gama-system.com/exchangerates.asmx?WSDL
-- Documentação do Serviço: http://webservices.gama-system.com/descriptions-ER-eng.asp?strFunction=ConvertToEUR#ConvertToEUR (disponível apenas em Eslovênio. Use o Google Chrome para permitir tradução automática)
+=== Documentação do Serviço
+
+A [documentação](http://webservices.gama-system.com/descriptions-ER-eng.asp) está disponível apenas em Eslovênio. Use o Google Chrome para permitir tradução automática).
 
 = RESTful Web Services
 
