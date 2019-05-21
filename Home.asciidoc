@@ -13,10 +13,9 @@ O serviço SOAP abaixo é um dos raros que ainda funcionam.
 A página é bastante interessante pois mostra a estrutura
 da requisição e da resposta SOAP, além
 de permitir testar o serviço por meio de uma interface Web.
-No entanto, este é um serviço pago e requer registro para testar por 7 dias.
 
-- Website: http://www.xignite.com/xCurrencies.asmx
-- WSDL: http://www.xignite.com/xCurrencies.asmx?WSDL
+- Website: http://webservices.gama-system.com/exchangerates.asmx?WSDL
+- WSDL: http://webservices.gama-system.com/exchangerates.asmx?WSDL
 
 = RESTful Web Services
 
