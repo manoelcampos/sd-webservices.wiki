@@ -14,8 +14,8 @@ A página é bastante interessante pois mostra a estrutura
 da requisição e da resposta SOAP, além
 de permitir testar o serviço por meio de uma interface Web.
 
-- Website: http://currencyconverter.kowabunga.net/converter.asmx
-- WSDL: http://currencyconverter.kowabunga.net/converter.asmx?WSDL
+- Website: http://www.xignite.com/xCurrencies.asmx
+- WSDL: http://www.xignite.com/xCurrencies.asmx?WSDL
 
 = RESTful Web Services
 
