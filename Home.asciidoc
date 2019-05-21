@@ -14,7 +14,7 @@ A página é bastante interessante pois mostra a estrutura
 da requisição e da resposta SOAP, além
 de permitir testar o serviço por meio de uma interface Web.
 
-- Website: http://webservices.gama-system.com/exchangerates.asmx?WSDL
+- Website: http://webservices.gama-system.com/exchangerates.asmx
 - WSDL: http://webservices.gama-system.com/exchangerates.asmx?WSDL
 
 = RESTful Web Services
