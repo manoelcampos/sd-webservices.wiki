@@ -21,6 +21,12 @@ de permitir testar o serviço por meio de uma interface Web.
 
 A http://webservices.gama-system.com/descriptions-ER-eng.asp[documentação] está disponível apenas em Eslovênio. Use o Google Chrome para permitir tradução automática.
 
+Métodos como o `GetCurrentExchangeRate(String strBank, String strCurrency, int intRank)` aceitam 3 parâmetros:
+
+- String strBank: sigla do banco de onde a cotação será obtida (use "BS" por exemplo)
+- String strCurrency: sigla da moeda para qual a cotação será obtida ("USD" para dólar)
+- int intRank: use 2 para obter a última cotação média 
+
 = RESTful Web Services
 
 - https://github.com/manoelcampos/sd-web-services/wiki/Padrões-de-APIs-REST[Padrões de APIs REST]
