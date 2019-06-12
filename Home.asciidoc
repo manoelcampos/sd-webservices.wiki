@@ -38,3 +38,4 @@ Métodos como o `GetCurrentExchangeRate(String strBank, String strCurrency, int 
 = RESTful Web Services
 
 - https://github.com/manoelcampos/sd-web-services/wiki/Padrões-de-APIs-REST[Padrões de APIs REST]
+- https://dennis-xlc.gitbooks.io/restful-java-with-jax-rs-2-0-en/content/en/index.html[E-Book: RESTfu­l Java­ with ­JAX-­RS 2.0­]
